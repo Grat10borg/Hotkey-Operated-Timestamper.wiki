@@ -3,7 +3,6 @@
 For H.O.T to run on your machine you'll need a Local Server to run it on, H.O.T needs a server that can run PHP Code. 
 Xampp can run PHP code and is what H.O.T has been developed on.
 
-## Download Xampp 
 you can download Xampp from https://www.apachefriends.org/download.html choose the one that fits for Your System OS
 
 ![Skærmbillede 2022-09-13 134836](https://user-images.githubusercontent.com/109081987/189893329-4bd4b280-93c6-4ae4-8e70-2f18b4000216.png)
