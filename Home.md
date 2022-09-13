@@ -1,4 +1,7 @@
 # Welcome to the Hotkey-Operated-Timestamper wiki!
+H.O.T: Hotkey Operated Timestamper & Highlight Oriented Timestamper were made to make Timestamping VODs from Streams Easier, 
+i hope you'll find H.O.T as helpful as i find it!
+
 please pick any point you want to read about
 
 ## Setting Up H.O.T for Local Timestamps
