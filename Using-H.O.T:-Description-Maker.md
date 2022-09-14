@@ -28,4 +28,4 @@ Then just click the Update YT Video Button to Update your Video!
 
 ![Skærmbillede 2022-09-14 105247](https://user-images.githubusercontent.com/109081987/190108847-aba95f37-17d3-4723-8b9c-6dc0bbee496a.png)
 
-Go back to Wiki? [Go Back](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki) | Next Page
+Go back to Wiki? [Go Back](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki) | [Next Page](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki/Using-H.O.T-Clip-Highlight-Maker)
