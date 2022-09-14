@@ -9,7 +9,7 @@ you can download Infowriter here: [https://obsproject.com/forum/resources/infowr
 Once downloaded add Info writer to OBS's PlugIns!
 Inside the Zipfile theres a OBSInfoWriter.dll that files needs to go into the 64bit Folder
 
-![Skærmbillede 2022-09-14 131940](https://user-images.githubusercontent.com/109081987/190140823-80c96e9b-5554-4523-9233-15ec56dacc8e.png)
+![image](https://user-images.githubusercontent.com/109081987/190147705-c6c4bc0b-1876-4f57-a81f-e1591f5a7ed5.png)
 
 Once you've done that restart OBS 
 
@@ -19,11 +19,9 @@ Then inside OBS you will be able to add a New Source. The InfoWriter Source, the
 
 Once placed Go into The Infowriters Properties. we need to change the Logfile to be the Timestamps.txt Inside H.O.T
 
-![Skærmbillede 2022-09-14 132125](https://user-images.githubusercontent.com/109081987/190141587-4817c07c-044a-4cb5-b9de-b351749b4c80.png)
-
 Selecting the Timestamps.txt
 
-![Skærmbillede 2022-09-14 131551](https://user-images.githubusercontent.com/109081987/190141601-5438d6cf-db05-4ed0-8f3f-9cbc9cc49729.png)
+![Skærmbillede 2022-09-14 135620](https://user-images.githubusercontent.com/109081987/190147358-9c9a6077-522f-491e-a565-1ea0f4be7aca.png)
 
 Now H.O.T Should be able to do Local Timestamps atleast!
 
