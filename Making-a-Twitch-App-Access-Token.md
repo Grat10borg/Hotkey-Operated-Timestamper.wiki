@@ -45,4 +45,4 @@ a Twitch App Access Token will Last Two months, and once its done just open the 
 
 and it should give you a new one, replace the oldie and it'll work fine again.
 
-
+Go back to Wiki? [Go Back](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki) | Next Page
