@@ -31,3 +31,5 @@ Theres a AfterTimestamps.txt and a BeforeTimestamps.txt file
 What is Written inside them will be place Either Before the Timestamps or After the timestamps.
 
 ![Skærmbillede 2022-09-14 135403](https://user-images.githubusercontent.com/109081987/190146841-c5a8873d-e524-427f-8a51-fafb244a5385.png)
+
+Go back to Wiki? [Go Back](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki) | [Next Page](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki/Using-H.O.T:-Description-Maker)
