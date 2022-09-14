@@ -18,4 +18,4 @@ Note: Only using H.O.T for local Timestamps means your missing out on a lot of f
 
 ## Using H.O.T
 *  [Using H.O.T: Description Maker : Hotkey Operated Timestamper](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki/Using-H.O.T:-Description-Maker)
-* Using H.O.T Clip Highlight Maker : Highlight Oriented Timestamper
+* [Using H.O.T Clip Highlight Maker : Highlight Oriented Timestamper](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki/Using-H.O.T-Clip-Highlight-Maker)
