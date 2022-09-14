@@ -12,6 +12,7 @@ When first ran H.O.T will make the Local timestamps and sort them into a descrip
 ![Skærmbillede 2022-09-14 104243](https://user-images.githubusercontent.com/109081987/190106201-62c80d02-0568-4105-858f-7c896417ba5f.png)
 
 If you Click on the Clip-Stamps Button it'll remove the Infowriter Timemarkers but will instead place Timestamps when You made Clips on your stream!
+
 ![Skærmbillede 2022-09-14 104908](https://user-images.githubusercontent.com/109081987/190107791-47d725a0-1291-4166-a0c2-81c23c5192cb.png)
 ![Skærmbillede 2022-09-14 104927](https://user-images.githubusercontent.com/109081987/190107829-bf604a20-3e13-4f35-952a-78d6b639700d.png)
 
