@@ -1,3 +1,8 @@
+![SpinGifHOT](https://user-images.githubusercontent.com/109081987/190124304-3209bfef-4686-4cbe-af4f-1f395ee7e4a4.gif)
+
+***
+
+
 # Welcome to the Hotkey-Operated-Timestamper wiki!
 H.O.T: Hotkey Operated Timestamper & Highlight Oriented Timestamper were made to make Timestamping VODs from Streams Easier, 
 i hope you'll find H.O.T as helpful as i find it!
