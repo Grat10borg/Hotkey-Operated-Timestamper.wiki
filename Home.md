@@ -17,7 +17,7 @@ Note: Only using H.O.T for local Timestamps means your missing out on a lot of f
 ## Setting Up H.O.T for Local Timestamps and Clip-Stamps
 * [Installing InfoWriter Plugin for OBS](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki/Installing-InfoWriter-Plugin-for-OBS)
 * [Setting Up Xampp for running H.O.T](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki/Setting-Up-Xampp-for-running-H.O.T)
-* Making a Twitch App Access Token
+* [Making a Twitch App Access Token](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki/Making-a-Twitch-App-Access-Token)
 * Making a Youtube Client Id and Api Key
 * [Making Your Settings for H.O.T](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki/Making-Your-Settings-for-H.O.T)
 
