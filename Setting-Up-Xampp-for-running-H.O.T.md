@@ -29,4 +29,4 @@ Note: that the last part of Local Host is the Name of the file. so if yours are 
 
 The Errors are because we're missing ALL of our settings we'll need to set that up also
 
-Go back to Wiki? [Go Back](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki) | Next Page
+Go back to Wiki? [Go Back](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki) | [Next Page](https://github.com/Grat10borg/Hotkey-Operated-Timestamper/wiki/Making-a-Twitch-App-Access-Token)
